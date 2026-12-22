@@ -1,0 +1,2 @@
+{"name":"Dock to Dock","short_name":"Dock to Dock","display":"standalone","scope":"./","background_color":"#0f1a1d","theme_color":"#0f1a1d",
+"icons":[{"src":"icon-180.png","sizes":"180x180","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}

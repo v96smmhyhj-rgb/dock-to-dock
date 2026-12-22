@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Dock to Dock"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0f1a1d">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
+<title>Dock to Dock</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="map" aria-label="Map of your route, docks and bike lanes"></div>
+<main id="panel">
+<h1>Dock to Dock</h1>
+<section class="card trip">
+<form id="f-from"><span class="dot" aria-hidden="true">S</span><input type="text" id="from" aria-label="Start" autocomplete="off" enterkeyhint="search" placeholder="Start: my location"><button type="button" id="here" aria-label="Start from my location"><svg viewBox="0 0 24 24" width="22" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg></button></form>
+<div class="results" id="r-from"></div>
+<form id="f-to"><span class="dot end" aria-hidden="true"></span><input type="text" id="to" aria-label="Destination" autocomplete="off" enterkeyhint="go" placeholder="Where to? Place or address"></form>
+<div class="results" id="r-to"></div>
+</section>
+<section id="stops" hidden><div class="head"><h2 id="stops-title">Go to</h2><button type="button" id="edit" aria-pressed="false">Edit</button></div><div class="card" id="stop-list"></div></section>
+<p id="status" role="status"></p>
+<div id="alert" role="alert" hidden></div>
+<div id="result"></div>
+</main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>
